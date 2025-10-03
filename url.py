@@ -1,27 +1,3 @@
-# import urllib.request
-# from bs4 import BeautifulSoup
-# url="https://www.nasa.gov"
-# response=urllib.request.urlopen(url)
-# data=response.read()
-# text=data.decode("utf-8")
-# print(text)
-# soup=BeautifulSoup(text,'html.parser')
-# page_title=soup.find('title')
-# title=page_title.text
-# print('page title',title)
-
-# import time
-# current_time=time.time()
-# print(current_time)
-# local_time = time.localtime()  # get structured time object
-# formatted_time = time.strftime("%Y-%m-%d %H:%M:%S", local_time)
-# print(formatted_time)
-
-# import webbrowser
-
-# webbrowser.open("https://www.nasa.gov")
-# webbrowser.open_new("https://www.nasa.gov")       # new window
-# webbrowser.open_new_tab("https://www.nasa.gov")   # new tab
 
 import requests
 import geocoder
